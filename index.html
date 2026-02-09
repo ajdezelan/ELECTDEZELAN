@@ -544,60 +544,59 @@
             <ul class="nav-menu">
                 <li><a href="#home" class="nav-link">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
                 <li><a href="#get-involved" class="nav-link">Get Involved</a></li>
                 <li><a href="#donate" class="nav-link">Donate</a></li>
+                <li><a href="#polling-location" class="nav-link" style="background: rgba(212, 175, 55, 0.15); border-left: 4px solid var(--accent);">Find Your Polling Location</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
         </nav>
 
         <main class="content">
             <!-- HOME SECTION -->
             <section id="home">
-                <div class="countdown-wrapper">
-                    <div class="countdown-label">Primary Election</div>
-                    <div class="countdown" id="countdown">
-                        <div class="countdown-unit">
-                            <div class="countdown-number" id="days">00</div>
-                            <div class="countdown-unit-label">Days</div>
-                        </div>
-                        <div class="countdown-unit">
-                            <div class="countdown-number" id="hours">00</div>
-                            <div class="countdown-unit-label">Hours</div>
-                        </div>
-                        <div class="countdown-unit">
-                            <div class="countdown-number" id="minutes">00</div>
-                            <div class="countdown-unit-label">Minutes</div>
-                        </div>
-                        <div class="countdown-unit">
-                            <div class="countdown-number" id="seconds">00</div>
-                            <div class="countdown-unit-label">Seconds</div>
-                        </div>
+                <div class="content-box" style="max-width: 900px; margin: 0 auto;">
+                    <h3 style="text-align: center; margin-bottom: 1.5rem;">Indiana Senate District 31</h3>
+                    <div style="text-align: center;">
+                        <img src="district-map.png" alt="State Senate District 31 Map" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);" />
                     </div>
+                    <p style="text-align: center; margin-top: 1.5rem; color: #666; font-size: 0.9rem;">
+                        Serving communities in Hamilton and Hancock Counties
+                    </p>
                 </div>
-                <div class="tagline">Buckle up.</div>
             </section>
 
             <!-- ABOUT SECTION -->
-            <!-- REPLACE CONTENT BELOW WITH YOUR BIO AND BACKGROUND -->
             <section id="about">
-                <h2 class="section-title">About</h2>
-                <div class="content-box">
-                    <h3>I have always called this place my home/h3>
-                    <p>AI was born and raised in Greenfield. I have two older brothers and one older sister. My dad is my hero and my mom was the best mom I could ever ask for. Unfortunately, I lost my mom to breast cancer when I was 16. Her spirit lives with me each and every day and I am grateful for the time I did have with her. Moms are the best - if you’re fortunate to still have your mother be sure to tell her you love her and be grateful for each and every moment you share with her. 
-
-I went to Cathedral High School and played varsity men’s volleyball under the direction of Coach Rhonda Low. Cathedral was and always will be a family to me. If you were fortunate enough to attend Cathedral you know what I am talking about. It is more than a high school, more than a preparatory school, it was truly a place to grow and to thrive. I was so very privileged to be a part of something so special. I graduated in 2005 as president of my senior class and I still keep in very close contact with a number of my CHS ‘05 classmates.
-.</p>
-                    <p>Add more paragraphs as needed. This is placeholder text that you'll replace with your actual content.</p>
+                <h2 class="section-title">About District 31</h2>
+                <div class="content-box" style="padding: 0; overflow: hidden;">
+                    <iframe 
+                        src="https://censusreporter.org/profiles/61000US18031-state-senate-district-31-in/" 
+                        style="width: 100%; height: 2000px; border: none;"
+                        title="State Senate District 31 Census Data"
+                    ></iframe>
                 </div>
-                
+            </section>
+
+            <!-- FIND YOUR POLLING LOCATION SECTION -->
+            <section id="polling-location">
+                <h2 class="section-title">Find Your Polling Location</h2>
                 <div class="content-box">
-                    <h3>Experience</h3>
-                    <p>Highlight your key accomplishments and experience here:</p>
-                    <ul>
-                        <li>Your first accomplishment or qualification</li>
-                        <li>Your second accomplishment or qualification</li>
-                        <li>Your third accomplishment or qualification</li>
-                    </ul>
+                    <h3>Where to Vote on May 5, 2026</h3>
+                    <p>Find your polling place for the Indiana Primary Election:</p>
+                    
+                    <a href="https://indianavoters.in.gov/" target="_blank" class="donate-button" style="margin-top: 2rem;">
+                        Look Up Your Polling Location
+                    </a>
+                    
+                    <p style="margin-top: 2rem;">
+                        <strong>Primary Election Date:</strong> Tuesday, May 5, 2026<br>
+                        <strong>Polls Open:</strong> 6:00 AM - 6:00 PM
+                    </p>
+                    
+                    <p style="margin-top: 1.5rem; font-size: 0.95rem; color: #666;">
+                        Make sure you're registered to vote and know your polling location before Election Day. 
+                        Early voting is also available - check the Indiana Voters Portal for dates and locations.
+                    </p>
                 </div>
             </section>
 
@@ -608,7 +607,7 @@ I went to Cathedral High School and played varsity men’s volleyball under the 
                 <div class="content-box">
                     <p>Have questions? Want to get in touch? Reach out to the campaign:</p>
                     
-                    <p><strong>Email:</strong> your-email@example.com</p>
+                    <p><strong>Email:</strong> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b1c8dec4c39cd4dcd0d8ddf1d4c9d0dcc1ddd49fd2dedc">[email&#160;protected]</a></p>
                     <p><strong>Phone:</strong> (555) 123-4567</p>
                     
                     <!-- Optional: Add a contact form below -->
@@ -669,10 +668,16 @@ I went to Cathedral High School and played varsity men’s volleyball under the 
         </main>
     </div>
 
-    <script>
+    <footer style="background: rgba(26, 58, 82, 0.05); border-top: 2px solid var(--accent); padding: 2rem; text-align: center; position: relative; z-index: 2; margin-top: 4rem;">
+        <p style="font-size: 0.9rem; color: var(--text); font-style: italic;">
+            Paid for by the Committee to Elect Andrew Dezelan
+        </p>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
         // Countdown
         function updateCountdown() {
-            const targetDate = new Date('May 5, 2026 00:00:00').getTime();
+            const targetDate = new Date('2026-05-05T00:00:00').getTime();
             const now = new Date().getTime();
             const distance = targetDate - now;
 
@@ -739,12 +744,3 @@ I went to Cathedral High School and played varsity men’s volleyball under the 
             });
 
             navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href').substring(1) === current) {
-                    link.classList.add('active');
-                }
-            });
-        });
-    </script>
-</body>
-</html>
